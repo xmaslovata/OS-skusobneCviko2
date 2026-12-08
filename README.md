@@ -1,1 +1,1 @@
-# OS-skusobneCviko2
+# OS skusobne cviko 2
